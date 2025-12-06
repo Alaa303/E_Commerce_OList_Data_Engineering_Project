@@ -3,10 +3,24 @@
 /silver/*
 /gold/*
 
-# Ignore Parquet or CSV files
+# Ignore Parquet and CSV files
 *.parquet
 *.csv
 
-# Python cache files
+# Ignore Python cache files
 __pycache__/
 *.pyc
+
+# Ignore virtual environment
+venv/
+.env/
+
+# Ignore logs
+*.log
+
+# Ignore system files
+.DS_Store
+Thumbs.db
+
+# Ignore Airflow database files
+airflow.db
