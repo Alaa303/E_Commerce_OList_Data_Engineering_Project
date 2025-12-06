@@ -1,0 +1,12 @@
+# Ignore data folders
+/bronze/*
+/silver/*
+/gold/*
+
+# Ignore Parquet or CSV files
+*.parquet
+*.csv
+
+# Python cache files
+__pycache__/
+*.pyc
