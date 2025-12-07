@@ -1,26 +1,25 @@
-# Ignore data folders
-/bronze/*
-/silver/*
-/gold/*
+# Data directories
+bronze/
+silver/
+gold/
 
-# Ignore Parquet and CSV files
+# Parquet and big files
 *.parquet
 *.csv
+*.json
 
-# Ignore Python cache files
-__pycache__/
-*.pyc
-
-# Ignore virtual environment
+# Virtual environments
 venv/
 .env/
 
-# Ignore logs
+# PySpark logs
 *.log
+derby.log
 
-# Ignore system files
-.DS_Store
-Thumbs.db
+# IntelliJ / VSCode stuff
+.idea/
+.vscode/
 
-# Ignore Airflow database files
-airflow.db
+# Python cache
+__pycache__/
+*.pyc
