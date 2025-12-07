@@ -53,6 +53,14 @@ The goal is to process and prepare E-Commerce data from Olist for analytics and 
 
 ---
 
+### Additional Analysis (Spark SQL)
+Performed simple analytical queries using Spark SQL such as:
+- Top-selling categories
+- Monthly revenue trends
+- average score of reviews by product category
+- Payment behavior analysis
+
+
 ## Project Structure
 
 ```plaintext
